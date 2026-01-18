@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Kanban & List ToDo</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>ToDo — Kanban / List</h1>
+      <div class="controls">
+        <button id="viewToggle">Switch to List View</button>
+        <input id="newColumnName" placeholder="New column name" />
+        <button id="addColumnBtn">Add Column</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="add-task">
+        <input id="taskText" placeholder="New task description" />
+        <select id="taskColumn"></select>
+        <button id="addTaskBtn">Add Task</button>
+      </section>
+
+      <section id="kanbanView" class="board"></section>
+      <section id="listView" class="list hidden"></section>
+    </main>
+
+    <footer>
+      <small>Saved in browser localStorage. Export/backup not included.</small>
+    </footer>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

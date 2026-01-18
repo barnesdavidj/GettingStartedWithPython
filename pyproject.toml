@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kanban-todo"
+version = "0.1.0"
+description = "Kanban and List ToDo app"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+  "Flask>=2.0",
+  "ruff>=0.14.13",
+]
+
+[project.scripts]
+kanban-todo = "app:main"
+
+[tool.setuptools]
+py-modules = ["app"]
